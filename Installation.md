@@ -9,5 +9,5 @@
      [Survival plus [Version] Loaded]
      [Creator: Red Cocoon]
      [Youtube]
-   If the setup has been sucessfully installed.
+   If the setup has been successfully installed.
 8. If the text still doesn't shows up, run /advancement revoke C0C00N only survival_plus:timer/root
