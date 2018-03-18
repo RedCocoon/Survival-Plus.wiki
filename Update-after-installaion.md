@@ -7,6 +7,6 @@
 6. If not, delete the old version of the datapack.
 7. If you are already in game, do /reload to reload the packs.
 8. If you are not in game, join the world that you updated Survival Plus on.
-9. Run /advancement revoke C0C00N only survival_plus:setup/root
+9. Run /advancement revoke @s only survival_plus:setup/root
 10. There will be a text saying: [Survival plus [Version] Loaded] [Creator: Red Cocoon] [Youtube] If the setup has been successfully updated. 
-11. If the text still doesn't shows up, run /advancement revoke C0C00N only survival_plus:timer/root
+11. If the text still doesn't shows up, run /advancement revoke @s only survival_plus:timer/root
