@@ -1,6 +1,6 @@
 Different from the normal crafting, this crafting requires player to throw items onto the ground in order to craft it.
 You can only do one ground crafting at a time per world dude to some technical limitation for now.
-To see what all the different stuff does, check [placeHolder].
+To see what all the different stuff does, click [[Here]](https://github.com/RedCocoon/Survival-Plus/wiki/Special-Stuffs).
 There is 11 ground crafting recipes right now (v1.2.0)
 To see normal crafting recipe, click [[Here]](https://github.com/RedCocoon/Survival-Plus/wiki/Crafting-Recipes)
 # Recipes
