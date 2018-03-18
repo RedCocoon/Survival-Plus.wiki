@@ -2,8 +2,8 @@ Different from the normal crafting, this crafting requires player to throw items
 You can only do one ground crafting at a time per world dude to some technical limitation for now.
 To see what all the different stuff does, check [placeHolder].
 There is 11 ground crafting recipes right now (v1.2.0)
-Recipes
-=
+To see normal crafting recipe, click [[Here]](https://github.com/RedCocoon/Survival-Plus/wiki/Crafting-Recipes)
+# Recipes
 1. 6 Glowstone + 1 Iron Helmet = 1 Night Cap
 2. 6 Orange Wool + 1 Iron Chestplate = 1 Hazmat Suit
 3. 6 Feather + 1 Iron Leggings = 1 Speedy Pants
