@@ -1,6 +1,7 @@
 As of the record now, in 1.1.0, there is 65 different crafting recipes added. 
 You can find them all in the Recipe Book.
-Recipes:
+To see recipes of ground crafting, click [[Here]](https://github.com/RedCocoon/Survival-Plus/wiki/Ground-Crafting)
+# Recipes:
 1. Craftable skulls: You can now craft player head, creeper head, skeleton head, zombie head and wither skeleton heads.
 2. Redo stairs and slab: You can now craft the slabs and stairs of a certain wood type back to it's plank forms.
 3. Better bark crafting: You now only need 2 pieces of log to craft it's bark equivalent. You can also craft them back into it's log form.
