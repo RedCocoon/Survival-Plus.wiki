@@ -10,4 +10,5 @@
      [Creator: Red Cocoon]
      [Youtube]
    If the setup has been successfully installed.
-8. If the text still doesn't shows up, run /advancement revoke C0C00N only survival_plus:timer/root
+8. If the text still doesn't shows up, run /advancement revoke @s only survival_plus:setup/root
+9. If it is still not working, do /advancement revoke @s only survival_plus:timer/root
