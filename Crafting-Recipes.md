@@ -1,5 +1,3 @@
-Crafting Recipes
-=
 As of the record now, in 1.1.0, there is 65 different crafting recipes added. 
 You can find them all in the Recipe Book.
 Recipes:
