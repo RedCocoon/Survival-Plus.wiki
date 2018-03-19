@@ -15,4 +15,11 @@ List of Blocks that can be "painted"
 4. Grass Block
 5. Chest
 6. Bookshelf
-7. Oak Planks
+7. All wood planks
+8. Torch
+9. Redstone Torch
+10. Ender Chest
+11. Jukebox
+12. Note Block
+13. Haybale
+
