@@ -22,4 +22,13 @@ List of Blocks that can be "painted"
 11. Jukebox
 12. Note Block
 13. Haybale
+14. Clock
+15. Firework Star
+16. Slimeball
+17. Ender Pearl
+18. Ender Eye
+19. Water Bucket 
+20. Lava Bucket
+21. Milk
+22. Bucket
 
