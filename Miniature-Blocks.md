@@ -1,4 +1,4 @@
-(v1.3.0+)[In-Development]
+(v1.3.0+)
 Miniature Blocks, blocks that looks like a normal block, except smaller.
 
 To obtain the Mini Block:
