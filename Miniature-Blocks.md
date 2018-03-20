@@ -1,5 +1,5 @@
 (v1.3.0+)
-Miniature Blocks, blocks that looks like a normal block, except smaller.
+Miniature Blocks, blocks that looks like a normal block, except smaller. It has no use at all except for decorative uses.
 
 To obtain the Mini Block:
 =
