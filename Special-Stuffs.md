@@ -13,6 +13,7 @@ Items
 2. Enchanting Emblem: Crafting Materials.
 3. Enchanted Magical Apple: Gives the same buffs as Enchanted Golden Apple.
 4. Block Breaker (Item): Used to turn a dispenser into a Block Breaker
+5. Wand of All Seeing: Gives Glow II effect to entities nearby.
 
 Blocks
 =
