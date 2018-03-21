@@ -26,8 +26,9 @@ List of Blocks that can be "painted"
 16. Slimeball
 17. Ender Pearl
 18. Ender Eye
-19. Water Bucket 
-20. Lava Bucket
-21. Milk
-22. Bucket
+19. Magma Cream
+20. Water Bucket 
+21. Lava Bucket
+22. Milk
+23. Bucket
 
