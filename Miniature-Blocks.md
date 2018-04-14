@@ -31,4 +31,8 @@ List of Blocks that can be "painted"
 21. Lava Bucket
 22. Milk
 23. Bucket
+24. Oak Log
+25. Spruce Log
+26. Acacia Log
+27. Dark Oak Log
 
