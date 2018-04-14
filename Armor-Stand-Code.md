@@ -9,6 +9,6 @@ Codes
 4. NoGravity : Makes the armor stand ignore gravity.
 5. Small : Makes the armor stand smaller.
 6. CustomNameVisible : Makes the armor stand's name visible.
--7. Kill : Kills the armor stand.- [Deleted at v1.4.5 for replacement at #8]
+7. Kill : Kills the armor stand. [Deleted at v1.4.5 for replacement at #8]
 8. Clean : Remove all the tags from the armor stand, and return all nametags back. [New in v1.4.5 as replacement of #7]
 
