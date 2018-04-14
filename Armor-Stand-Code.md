@@ -11,4 +11,5 @@ Codes
 6. CustomNameVisible : Makes the armor stand's name visible.
 7. Kill : Kills the armor stand. [Deleted at v1.4.5 for replacement at #8]
 8. Clean : Remove all the tags from the armor stand, and return all nametags back. [New in v1.4.5 as replacement of #7]
-
+9. Unbreakable : Makes the armor stand invulnerable, unable to be broken, unless in creative mode. [New in v1.5.0]
+10. InventoryLock : Locks all of the armor stand's inventory. [New in v1.5.0]
