@@ -15,3 +15,9 @@ To see normal crafting recipe, click [[Here]](https://github.com/RedCocoon/Survi
 9. 4 Lapis Lazuli + 1 Enchanting Emblem = 1 Enchanted Book (Fortune I)
 10. 1 Gold Pickaxe + 1 Enchanting Emblem = 1 Enchanted Book (Efficiency II)
 11. 1 Diamond Pickaxe + 1 Hopper = 1 Block Breaker
+12. 6 Glowstone + 1 Blaze Rod = 1 Wand of All Seeing
+13. 1 Ender Pearl + 5 Obsidian = 1 Quantum Hopper
+14. 1 Quantum Hopper + 5 Iron Block = 1 Quantum Item Magnet
+15. 2 Emerald + 1 wool = 1 Sleeping Charm
+16. 2 Magma Cream + 1 wool = 1 Fire Charm
+17. 2 Strong Speed Potion (Speed II Potion) + 1 wool = 1 Wind Charm
