@@ -20,4 +20,4 @@ To see normal crafting recipe, click [[Here]](https://github.com/RedCocoon/Survi
 14. 1 Quantum Hopper + 5 Iron Block = 1 Quantum Item Magnet
 15. 2 Emerald + 1 wool = 1 Sleeping Charm
 16. 2 Magma Cream + 1 wool = 1 Fire Charm
-17. 2 Strong Speed Potion (Speed II Potion) + 1 wool = 1 Wind Charm
+17. 1 Strong Speed Potion (Speed II Potion) + 1 wool = 1 Wind Charm
