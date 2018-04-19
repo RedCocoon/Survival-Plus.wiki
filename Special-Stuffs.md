@@ -12,16 +12,13 @@ Items
 1. Enchanted Potato: Crafting Materials.
 2. Enchanting Emblem: Crafting Materials.
 3. Enchanted Magical Apple: Gives the same buffs as Enchanted Golden Apple.
-4. Block Breaker (Item): Used to turn a dispenser into a Block Breaker
+4. Block Breaker (Item): Used to turn a dispenser into a Block Breaker (Block).
 5. Wand of All Seeing: Gives Glow II effect to entities nearby.
+6. Quantum Hopper (Item): Used to turn a hopper into a Quantum Hopper (Block).
 
-Blocks
+Machinaries
 =
-1. Light Blue Glazed Terracotta: Gives Speed I when stepped on.
-2. Lime Glazed Terracotta: Gives Jump Boost I when stepped on.
-3. Purple Glazed Terracotta: Gives Nausea IV when stepped on.
-4. Yellow Glazed Terracotta: Gives Night Vision X when stepped on.
-5. Yellow Glazed Terracotta: Moves you towards the direction of the arrow.
-6. Block Breaker (Block): Can be used as normal dispenser but if powered with redstone it will break the block in the dirrection of it's facing.
+1. Block Breaker (Block): Can be used as normal dispenser but if powered with redstone it will break the block in the dirrection of it's facing.
+2. Quantum Hopper (Block): Can be used as normal hopper and will teleports items within a 7 blocks spherical radius onto it.
 
  
