@@ -21,7 +21,7 @@ Items
 Machineries
 =
 1. Block Breaker (Block): Can be used as normal dispenser but if powered with redstone it will break the block in the dirrection of it's facing.
-2. Quantum Hopper (Block): Can be used as normal hopper and will teleports items within a 7 blocks spherical radius onto it.
+2. Quantum Hopper (Block): Can be used as normal hopper and will teleports items within a 7 blocks spherical radius onto it. When given a redstone signal it will be switched off.
 
 Crafting Components 
 = 
